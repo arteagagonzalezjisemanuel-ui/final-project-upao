@@ -1,13 +1,10 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
-package FarmaciaProject;
 
-/**
- *
- * @author José
- */
+package FarmaciaProject;
+import java.io.*;
 public class Program {
+    static BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+    
+    
+    
     
 }
