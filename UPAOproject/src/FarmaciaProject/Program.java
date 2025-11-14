@@ -9,5 +9,6 @@ package FarmaciaProject;
  * @author José
  */
 public class Program {
+    // This is a comment
     
 }
